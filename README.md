@@ -2,7 +2,7 @@
 
 Personal portfolio showcasing Site Reliability Engineering and Observability expertise.
 
-**Live:** https://rdammala.github.io/SRE-Observability-Engineering/
+**Live:** https://rdammala-org.github.io/SRE-Observability-Engineering/
 
 ## Theme
 - Color: Slate Blue / Steel Blue (#475569 → #38bdf8)
